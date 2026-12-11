@@ -136,8 +136,8 @@ jobs:
           VER: ${{ needs.resolve-version.outputs.version }}
           TAG: ${{ needs.resolve-version.outputs.tag }}
         run: |
-          git config --local user.email "github-actions@comet.com"
-          git config --local user.name "github-actions"
+          git config --local user.email "343190037+comet-ci-bot[bot]@users.noreply.github.com"
+          git config --local user.name "comet-ci"
           if git diff --quiet pyproject.toml; then
             echo "::error title=Release::pyproject.toml unchanged after writing $VER — expected a bump from the last tag, aborting."
             exit 1
